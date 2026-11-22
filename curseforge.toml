@@ -1,4 +1,4 @@
-project_id = 0
+project_id = 1824122
 jar = "build/libs/utilitymobs-3.1.0.jar"
 changelog = "CHANGELOG.md"
 changelog_type = "markdown"
