@@ -1,0 +1,40 @@
+
+entity.utilitymobs.UMFishHook.name=Fish Hook
+
+entity.utilitymobs.GenericGolem.name=Golem
+
+entity.utilitymobs.AnvilGolem.name=Anvil Golem
+entity.utilitymobs.ChestEnderGolem.name=Ender Chest Golem
+entity.utilitymobs.ChestGolem.name=Chest Golem
+entity.utilitymobs.ChestTrappedGolem.name=Trapped Chest Golem
+entity.utilitymobs.FurnaceGolem.name=Furnace Golem
+entity.utilitymobs.JukeboxGolem.name=Jukebox Golem
+entity.utilitymobs.LanternGolem.name=Jack o'Lantern Golem
+entity.utilitymobs.WorkbenchGolem.name=Crafting Table Golem
+
+entity.utilitymobs.ArmorGolem.name=Armor Golem
+entity.utilitymobs.BoundSoul.name=Bound Soul
+entity.utilitymobs.GildedGolem.name=Gilded Golem
+entity.utilitymobs.MelonGolem.name=Melon Golem
+entity.utilitymobs.ObsidianGolem.name=Obsidian Golem
+entity.utilitymobs.Scarecrow.name=Scarecrow
+entity.utilitymobs.SteamGolem.name=Steam Golem
+entity.utilitymobs.StoneGolem.name=Stone Golem
+entity.utilitymobs.StoneLargeGolem.name=Large Stone Golem
+entity.utilitymobs.UMIronGolem.name=Iron Golem
+entity.utilitymobs.UMSnowGolem.name=Snow Golem
+
+entity.utilitymobs.BrickTurret.name=Stone Brick Turret
+entity.utilitymobs.FireballTurret.name=Fireball Turret
+entity.utilitymobs.FireTurret.name=Fire Turret
+entity.utilitymobs.GatlingTurret.name=Gatling Turret
+entity.utilitymobs.GhastTurret.name=Ghast Turret
+entity.utilitymobs.KillerTurret.name=Killer Turret
+entity.utilitymobs.ObsidianTurret.name=Obsidian Turret
+entity.utilitymobs.ShotgunTurret.name=Shotgun Turret
+entity.utilitymobs.SniperTurret.name=Sniper Turret
+entity.utilitymobs.SnowTurret.name=Snow Turret
+entity.utilitymobs.StoneTurret.name=Stone Turret
+entity.utilitymobs.VolleyTurret.name=Volley Turret
+
+entity.utilitymobs.StoneColossus.name=Stone Colossus
