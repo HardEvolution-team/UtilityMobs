@@ -28,7 +28,7 @@ import net.minecraftforge.fml.common.network.NetworkRegistry;
 import net.minecraftforge.fml.common.network.simpleimpl.SimpleNetworkWrapper;
 import net.minecraftforge.fml.relauncher.Side;
 
-@Mod(modid = Reference.MOD_ID, name = Reference.MOD_NAME, version = Reference.VERSION, dependencies = "required-after:archaiclib@[1.31.0,)")
+@Mod(modid = Reference.MOD_ID, name = Reference.MOD_NAME, version = Reference.VERSION, dependencies = "required-after:archaiclib@[1.47.0,)")
 public class _UtilityMobs {
    public static final String MODID = Reference.MOD_ID;
    public static final String VERSION = Reference.VERSION;
@@ -37,7 +37,7 @@ public class _UtilityMobs {
    public static _UtilityMobs instance;
    @SidedProxy(clientSide = "com.electrifiedded.utilitymobs.client.ClientProxy", serverSide = "com.electrifiedded.utilitymobs.CommonProxy")
    public static CommonProxy proxy;
-   public static final Random random = new Random();
+   public static final Random random = new com.electrifiedded.archaiclib.util.FastRandom();
    public static SimpleNetworkWrapper CHANNEL;
    public static final String TEXTURE = "utilitymobs:textures/models/";
    public static final String[] UTILITY_TYPES = new String[]{"Block", "Golem", "Hostile", "Turret", "Colossal"};
@@ -144,6 +144,7 @@ public class _UtilityMobs {
       new BuildHelper();
       new TickHandler();
       new EventHandler();
+      com.electrifiedded.utilitymobs.compat.UMJei.register();
    }
 
    public static String parseName(String name) {
